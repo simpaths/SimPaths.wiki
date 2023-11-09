@@ -20,3 +20,41 @@
 
 6. Click the "Build simulation model" button, and when the process finishes, click the "Start simulation" button.
 7. You have now successfully run the simulation. Analyse real-time output and modify model parameters if desired.
+
+## Compiling and running SimPaths with Maven in the command line
+
+SimPaths can also be compiled by Maven ([installation instructions here](https://maven.apache.org/install.html)) and run from the command line without an IDE. After cloning the repository and setting up the JDK, in the root directory you can run:
+```
+$ mvn clean package
+```
+... to create two runnable jars for single- and multi-run SimPaths:
+```
+.
+SimPaths/
+      ...
+      |-- multirun.jar
+      |-- singlerun.jar
+      `-- src
+```
+
+To run a single SimPaths run (with GUI) and set up a population for subsequent multiruns:
+```
+$ java -jar singlerun.jar
+```
+
+### Running SimPathsMultiRun with parameters
+
+After running SimPathsStart (either with `singlerun.jar` or [SimPathsStart as above](#running-simpaths-for-the-first-time)) to build the experiment, you can run multiple runs with `multirun.jar` using the following options:
+
+- `-r` random seed for first run (incremented by +1 for subsequent runs)
+- `-p` simulated population size
+- `-n` number of runs
+- `-s` start year of runs
+- `-e` end year of runs
+- `-g` [true/false] show/hide gui
+- `-f` write console output to file (in 'output/logs/run_[seed].txt')
+
+e.g.
+```
+$ java -jar multirun.jar -r 100 -p 50000 -n 20 -s 2017 -e 2020 -g false -f
+```
