@@ -58,5 +58,5 @@ A secondary subjective-wellbeing process adjusts estimates obtained by the prima
 ### 11. Statistical display
 At the end of each simulated year, SimPaths generates a series of year specific summary statistics. All of these statistics are saved for post-simulation analysis, with a subset of results also reported graphically as the simulation proceeds. 
 
-# Further reading
-Refer to the technical description of SimPaths classes. 
+# Further resources
+Refer to the [technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes).
