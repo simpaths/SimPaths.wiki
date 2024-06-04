@@ -6,4 +6,6 @@ See [how to run the model](https://github.com/centreformicrosimulation/SimPaths/
 
 See [model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/Model-structure) for a detailed description of the functionality provided by the model.
 
+See [data](https://github.com/centreformicrosimulation/SimPaths/wiki/Data) section for information about data sources used by SimPaths.
+
 See the [technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
