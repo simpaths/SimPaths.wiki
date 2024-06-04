@@ -21,7 +21,7 @@ SimPaths implements a hierarchical architecture where individuals are organised 
 
 Each module is composed of one or more processes; for example, the ageing module contains ageing, mortality, child maturation, and population alignment processes. Empirical specification of dynamic processes makes extensive use of cross-module characteristics (state variables).
 
-## Simulation modules
+## Simulated modules
 
 ### 1. Ageing
 In each simulated year, agents are first subject to the ageing process, followed by population alignment. The alignment process adjusts the simulated population to match official population projections distinguished by gender, age (single-year brackets), and geographic region at NUTS1 level, which ensures that simulated output remains representative of the country’s population. 
