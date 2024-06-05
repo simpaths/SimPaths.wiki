@@ -11,4 +11,6 @@ Refer to:
 
 * [data](https://github.com/centreformicrosimulation/SimPaths/wiki/Data) section for information about data sources used by SimPaths.
 
+* [model parametrisation](https://github.com/centreformicrosimulation/SimPaths/wiki/Model-parametrisation) section for information about model parameters. 
+
 * [technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
