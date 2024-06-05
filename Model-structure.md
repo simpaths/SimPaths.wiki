@@ -130,7 +130,18 @@ When wealth is not projected by the model, then the incidence of capital income 
 
 For individuals simulated to be in receipt of capital income, the amount of capital income is described by linear regression models that condition on gender, age, lagged health status, lagged gross employment income, lagged capital income, region, and year for individual in continuous education. Individuals not in continuous education are also distinguished by their level of education, lagged employment status, and lagged household composition.
 
-When wealth is explicitly projected by the model, then capital income is the product of net asset holdings and an assumed rate of return. 
+When wealth is explicitly projected by the model, then capital income is the product of net asset holdings and an assumed rate of return. The rate of return varies by year, and by the value of benefit unit net wealth, w_{i,t}, as described by:
+
+$$
+r_{i,t} = 
+\begin{cases} 
+r_{a,t} & \text{if } w_{i,t} \ge 0 \\
+r_{dl,t} + (r_{du,t} - r_{dl,t}) \phi_{i,t} & \text{otherwise}
+\end{cases}
+$$
+
+where  $i$ denotes the benefit unit and $t$ denotes time. $1 \ge \phi_{i,t} \ge 0$ denotes the (bounded) ratio of benefit unit debt to full-time potential earnings. Assuming $r_{du,t} \ge r_{dl,t}$ reflects a ‘soft constraint’ where interest rates increase with indebtedness.
+
 
 ### 7. Labour income
 The labour income module projects potential (hourly) wage rates for each simulated adult in each year and their associated labour activity. Given potential wage rates, hours of paid employment by all adult members of a benefit unit are generated. Labour (gross) income is then determined by multiplying hours worked by the wage rate. 
