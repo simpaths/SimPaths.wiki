@@ -11,7 +11,7 @@ Description of the tax and benefit system is provided through UKMOD output files
 
 To learn more about UKMOD, visit [UKMOD's website](https://www.microsimulation.ac.uk/ukmod/). 
 
-## Model parameters
+## Model parameters [stored on Github](https://github.com/centreformicrosimulation/SimPaths/tree/develop/input)
 
 ### align_ files 
 Files listed below contain alignment targets.
