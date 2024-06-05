@@ -10,3 +10,48 @@ The most recent parametrisation of the model is [stored on Github](https://githu
 Description of the tax and benefit system is provided through UKMOD output files stored in the [EUROMODoutput](https://github.com/centreformicrosimulation/SimPaths/tree/develop/input/EUROMODoutput/) folder. Version developed on the basis of test data, which can be shared on GitHub, is available in the [training subfolder](https://github.com/centreformicrosimulation/SimPaths/tree/develop/input/EUROMODoutput/training). 
 
 To learn more about UKMOD, visit [UKMOD's website](https://www.microsimulation.ac.uk/ukmod/). 
+
+## Model parameters
+
+### align_ files 
+Files listed below contain alignment targets.
+
+* align_educLevel.xlsx
+* align_employment.xlsx 
+* align_popProjections.xlsx 
+* align_student_under30.xlsx
+
+### projections_ files
+Files listed below contain demographic projections.
+
+* projections_fertility.xlsx 
+* projections_mortality.xlsx
+
+### reg_ files
+Files listed below contain regression estimates for specific processes described in the [model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/Model-structure) section.
+
+* reg_RMSE.xlsx 
+* reg_childcarecost.xlsx 
+* reg_education.xlsx 
+* reg_employmentSelection.xlsx
+* reg_fertility.xlsx 
+* reg_health.xlsx 
+* reg_health_mental.xlsx 
+* reg_home_ownership.xlsx 
+* reg_income.xlsx 
+* reg_labourCovid19.xlsx 
+* reg_labourSupplyUtility.xlsx 
+* reg_leaveParentalHome.xlsx 
+* reg_partnership.xlsx 
+* reg_retirement.xlsx 
+* reg_socialcare.xlsx 
+* reg_unemployment.xlsx 
+* reg_wages.xlsx
+
+### scenario_ files
+Files listed below contain parameters reflecting specific modelling assumptions. 
+
+* scenario_CPI.xlsx 
+* scenario_employments_furloughed.xlsx 
+* scenario_parametricMatching.xlsx 
+* scenario_retirementAgeFixed.xlsx
