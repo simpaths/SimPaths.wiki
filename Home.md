@@ -16,3 +16,4 @@ Refer to:
 * [technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
 
 ## Video tutorials:
+* [Technical set-up](https://panopto.essex.ac.uk/Panopto/Pages/Viewer.aspx?id=52fb9b12-1648-4f94-bb2b-b28900ec32ca) Setting up the work environment. 
