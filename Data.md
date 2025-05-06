@@ -13,7 +13,7 @@ Training data are provided for the initial popualtion (1) and the donor populati
 
 ## Obtaining data for the initial population (for the UK)
 In addition to training data, the model comes supplied with a set of Stata do files that have been written to extract input data from the UKHLS. These do files can be found in the model directory: `SimPaths/input/InitialPopulations/compile`. 
-1. Obtain the most recent version of the UKHLS UK data service (UKDA-6614-stata).
+1. Obtain the most recent version of the UKHLS [UK data service](https://ukdataservice.ac.uk/) (UKDA-6614-stata).
 2. Use Stata to open file 00_master.do, and edit global variables at the top of the file, save and run.
 3. Copy the files generated following (2) to model directory: `SimPaths/input/InitialPopulations`.
 4. Run SimPathsStart, and select option "Load new input data for starting populations" from the Start-up Options.
