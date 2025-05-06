@@ -12,7 +12,7 @@ The model has been designed to draw the initial population from data reported by
 Training data are provided for the initial popualtion (1) and the donor populations (2) because these data sources are drawn from publicly available sources that are subject to limitations by the respective data providers. The following sections describe how to generate 'release' data for these two data sets.
 
 ## Obtain data for the initial population (for the UK)
-In addition to training data, the model comes supplied with a set of Stata do files that have been written to extract input data from the UKHLS. These do files can be found in the model directory: `SimPaths/input/InitialPopulations/compile`. 
+In addition to training data, the model comes supplied with a set of Stata do files that have been written to extract input data from the UKHLS. These do files can be found in the model directory: `SimPaths/input/InitialPopulations/compile/`. 
 1. Obtain the most recent version of the UKHLS [UK data service](https://ukdataservice.ac.uk/) (UKDA-6614-stata).
 2. Use Stata to open file 00_master.do, and edit global variables at the top of the file, save and run.
 3. Copy the files generated following (2) to model directory: `SimPaths/input/InitialPopulations/`.
