@@ -16,7 +16,7 @@ Refer to:
 * [Technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
 
 ## SimPaths Executable
-SimPaths can be installed on your computer and run as a stand-alone application. The latest release of the executable is based on version 2023.12.18 and can be found here [here](https://github.com/centreformicrosimulation/SimPaths/releases/tag/2023.12.18).
+SimPaths can be installed on your computer and run as a stand-alone application. The latest release of the executable is based on version 2023.12.18 and can be found [here](https://github.com/centreformicrosimulation/SimPaths/releases/tag/2023.12.18).
 
 ## Video tutorials
 * [Executable](https://panopto.essex.ac.uk/Panopto/Pages/Viewer.aspx?id=02b8c98b-82b7-4a44-8a1e-b29600c9c1b5) Installing and running the model from the executable.
