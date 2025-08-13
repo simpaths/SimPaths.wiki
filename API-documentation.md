@@ -7,9 +7,9 @@ The documentation website is updated automatically whenever a commit is pushed t
 
 To update the API documentation, add or modify Javadoc comments in the source code following [this guide](https://www.oracle.com/uk/technical-resources/articles/java/javadoc-tool.html), then push your changes to the `develop` branch.
 
-## [Workflow](https://github.com/centreformicrosimulation/SimPaths/blob/develop/.github/workflows/publish-javadoc.yml) Details
+## Workflow Details
 
-The workflow automates the generation and publishing of HTML documentation from Javadoc comments whenever changes are pushed to the `develop` branch.
+[The workflow](https://github.com/centreformicrosimulation/SimPaths/blob/develop/.github/workflows/publish-javadoc.yml) automates the generation and publishing of HTML documentation from Javadoc comments whenever changes are pushed to the `develop` branch.
 
 ```
 on:
