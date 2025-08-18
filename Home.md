@@ -5,13 +5,9 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 Refer to:
 
-*  [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/How-to-run-the-model) page to get started. It explains how to set up and run the simulation for the first time.
-
-* [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/Model-structure) for a detailed description of the functionality provided by the model.
+* [SimPaths General](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General) page for all the basic information on SimPaths: i) [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time; ii) [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-parametrisation) elaborates on the information about model parameters; iii) [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-structure) describes in detail the functionality provided by the model.
 
 * [Data](https://github.com/centreformicrosimulation/SimPaths/wiki/Data) section for information about data sources used by SimPaths.
-
-* [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/Model-parametrisation) section for information about model parameters. 
 
 * [Technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
 
