@@ -20,13 +20,13 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 > [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#simpaths-development) illustrates how to commit changes using GitHub;
 
-> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#simpathsstart-class) goes through the the structure of the corresponding class of the model.
+> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#simpathsstart-class) goes through the structure of the corresponding class of the model.
 
 
 ***
 
 
-[SimPaths for External Users](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-External-Users) page is conceived .
+[SimPaths for External Users](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-External-Users) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java.
 
 ***
 
@@ -40,7 +40,4 @@ SimPaths can be installed on your computer and run as a stand-alone application.
 ## Video tutorials
 * [Executable](https://panopto.essex.ac.uk/Panopto/Pages/Viewer.aspx?id=02b8c98b-82b7-4a44-8a1e-b29600c9c1b5) Installing and running the model from the executable.
 * [Technical set-up](https://panopto.essex.ac.uk/Panopto/Pages/Viewer.aspx?id=52fb9b12-1648-4f94-bb2b-b28900ec32ca) Setting up the work environment.
-* [Model structure](https://panopto.essex.ac.uk/Panopto/Pages/Viewer.aspx?id=79131b43-1f7b-4a06-9bdf-b29600c9c24b) Understanding the model structure.
-
-
- 
+* [Model structure](https://panopto.essex.ac.uk/Panopto/Pages/Viewer.aspx?id=79131b43-1f7b-4a06-9bdf-b29600c9c24b) Understanding the model structure. 
