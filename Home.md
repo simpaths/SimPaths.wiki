@@ -26,7 +26,7 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 ***
 
 
-[Technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
+[SimPaths for External Users](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-External-Users) page is conceived .
 
 ***
 
