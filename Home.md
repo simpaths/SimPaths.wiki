@@ -2,14 +2,24 @@
 
 Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulation/SimPaths) project! This Wiki serves as the central hub for all documentation related to our project. Whether you are a new contributor, user, or just curious about what we're working on, you'll find useful information here.
 
+***
 
-Refer to:
+[SimPaths General](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General) page containts all the basic information on SimPaths:
+> [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time;
 
-* [SimPaths General](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General) page for all the basic information on SimPaths: i) [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time; ii) [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-parametrisation) elaborates on the information about model parameters; iii) [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-structure) describes in detail the functionality provided by the model.
+> [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-parametrisation) elaborates on the information about model parameters;
 
-* [Data](https://github.com/centreformicrosimulation/SimPaths/wiki/Data) section for information about data sources used by SimPaths.
+> [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-structure) describes in detail the functionality provided by the model.
 
-* [Technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
+***
+
+[Data](https://github.com/centreformicrosimulation/SimPaths/wiki/Data) section provides information about data sources used by SimPaths.
+
+***
+
+[Technical description of SimPaths classes](https://github.com/centreformicrosimulation/SimPaths/wiki/Technical-description-of-SimPaths-classes) for a technical description of various classes used by SimPaths.
+
+***
 
 ## SimPaths Executable
 SimPaths can be installed on your computer and run as a stand-alone application. The latest release of the executable is based on version 2023.12.18 and can be found [here](https://github.com/centreformicrosimulation/SimPaths/releases/tag/2023.12.18).
