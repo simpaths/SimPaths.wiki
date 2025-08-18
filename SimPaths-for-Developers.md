@@ -78,7 +78,7 @@ GitHub pages is combined with the GitHub Actions workflow to ensure that the doc
 ***
 
 
-# Modifications to SimPaths: Introducing a New Variable in SimPaths (an Application using "Ethnicity")
+# Modifications to SimPaths: Introducing a New Variable (Application using "Ethnicity")
 
 This page explains how to add a new variable to the SimPaths model. A similar approach can be used to add other variables. This example concerns the insertion of an additional variable, "Ethnicity", named `dot01`, defined in six categories, and whose issue is detailed [here](https://github.com/centreformicrosimulation/SimPaths/issues/212). Before starting, the user must be sure to have carefully read and be set to Point 2.2 of the page [_SimPaths Development_](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-Development). This tutorial starts from that point.
 
