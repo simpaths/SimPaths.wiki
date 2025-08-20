@@ -13,7 +13,7 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 ***
 
-[**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-External-Users) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java.
+[**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java.
 
 ***
 
