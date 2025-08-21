@@ -4,7 +4,7 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 ***
 
-[**1. SimPaths General**](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General) page contains all the basic information on SimPaths:
+[**1. SimPaths General**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General) page contains all the basic information on SimPaths:
 > [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time;
 
 > [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-parametrisation) elaborates on the information about model parameters;
@@ -17,7 +17,7 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 ***
 
-[**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
+[**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
 > [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#api-documentation-link) provides the links to the various packages used in SimPaths;
 
 > [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#modifications-to-simpaths-introducing-a-new-variable-application-using-ethnicity) explains how to add a new variable to the model;
@@ -28,6 +28,6 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 ***
 
-[**4. Data**](https://github.com/centreformicrosimulation/SimPaths/wiki/Data) section provides information about data sources used by SimPaths.
+[**4. Data**](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-Data) section provides information about data sources used by SimPaths.
 
 ***
