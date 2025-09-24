@@ -5,11 +5,11 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 ***
 
 [**1. SimPaths General**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General) page contains all the basic information on SimPaths:
-> [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time;
+> [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time;
 
-> [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-parametrisation) elaborates on the information about model parameters;
+> [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-parametrisation) elaborates on the information about model parameters;
 
-> [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-General#model-structure) describes in detail the functionality provided by the model.
+> [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-structure) describes in detail the functionality provided by the model.
 
 ***
 
@@ -18,13 +18,13 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 ***
 
 [**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
-> [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#api-documentation-link) provides the links to the various packages used in SimPaths;
+> [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#api-documentation-link) provides the links to the various packages used in SimPaths;
 
 > [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#modifications-to-simpaths-introducing-a-new-variable-application-using-ethnicity) explains how to add a new variable to the model;
 
-> [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#simpaths-development) illustrates how to commit changes using GitHub;
+> [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#simpaths-development) illustrates how to commit changes using GitHub;
 
-> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#simpathsstart-class) goes through the structure of the corresponding class of the model.
+> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#simpathsstart-class) goes through the structure of the corresponding class of the model.
 
 ***
 
