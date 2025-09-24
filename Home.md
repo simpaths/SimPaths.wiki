@@ -20,7 +20,7 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 [**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
 > [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#api-documentation-link) provides the links to the various packages used in SimPaths;
 
-> [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/SimPaths-for-Developers#modifications-to-simpaths-introducing-a-new-variable-application-using-ethnicity) explains how to add a new variable to the model;
+> [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#modifications-to-simpaths-introducing-a-new-variable-application-using-ethnicity) explains how to add a new variable to the model;
 
 > [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#simpaths-development) illustrates how to commit changes using GitHub;
 
