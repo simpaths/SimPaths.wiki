@@ -14,11 +14,11 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 ***
 
 [**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
-> Simple run without modifications.
+> [Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#basic-simpaths-run).
   
-> Tax reform simulation (via UKMOD).
+> [Tax reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#tax-reform-simulation) (via UKMOD).
 
-> Change in the parameters of the model (using the GUI or modifying the parameter classes).  
+> [Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#change-in-the-parameters-of-the-model) (using the GUI or modifying the parameter classes).  
 
 ***
 
