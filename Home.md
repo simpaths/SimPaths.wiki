@@ -1,6 +1,12 @@
 # SimPaths Wiki
 
-Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulation/SimPaths) project! This Wiki serves as the central hub for all documentation related to our project. Whether you are a new contributor, user, or just curious about what we're working on, you'll find useful information here.
+Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulation/SimPaths) project! This Wiki serves as the central hub for all documentation related to our project. Whether you are a new contributor, user, or just curious about what we are working on, you'll find useful information here.
+
+SimPaths is an open-source framework for modelling individual and household life course events across multiple domains. The framework projects life histories over time, developing detailed representations of career paths, family and intergenerational relationships, health, and financial circumstances. As a family of models, SimPaths offers a dynamic simulation of how life events evolve and interact within populations. For a detailed description of the building blocks of the model, visit the [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-structure) page.
+ 
+SimPaths models currently exist for the UK, Greece, Hungary, Italy, and Poland. This page refers to the UK model; the other European models are available at the corresponding [SimPathsEU](https://github.com/centreformicrosimulation/SimPathsEU) page.
+
+Research based on SimPaths is rich and growing. See the full list of published and working papers in the Research page.
 
 ***
 
@@ -33,6 +39,6 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 ***
 
-[**4. Data**](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-Data) section provides information about data sources used by SimPaths.
+[**4. Data**](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-Data) page provides information about data sources used by SimPaths.
 
 ***
