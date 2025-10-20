@@ -37,6 +37,8 @@ Research based on SimPaths is rich and growing. See the full list of published a
 
 > [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#simpathsstart-class) goes through the structure of the corresponding class of the model.
 
+> [Validating SimPaths](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#validating-simpaths) details how to run validation on SimPaths. 
+
 ***
 
 [**4. Data**](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-Data) page provides information about data sources used by SimPaths.
