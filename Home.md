@@ -29,15 +29,15 @@ Research based on SimPaths is rich and growing. See the full list of published a
 ***
 
 [**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
-> [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#api-documentation-link) provides the links to the various packages used in SimPaths;
+> [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#31-api-documentation-link) provides the links to the various packages used in SimPaths;
 
-> [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#modifications-to-simpaths-introducing-a-new-variable-application-using-ethnicity) explains how to add a new variable to the model;
+> [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#32-modifications-to-simpaths-introducing-a-new-variable) explains how to add a new variable to the model;
 
-> [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#simpaths-development) illustrates how to commit changes using GitHub;
+> [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#33-simpaths-development) illustrates how to commit changes using GitHub;
 
-> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#simpathsstart-class) goes through the structure of the corresponding class of the model.
+> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#34-simpathsstart-class) goes through the structure of the corresponding class of the model.
 
-> [Validating SimPaths](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#validating-simpaths) details how to run validation on SimPaths. 
+> [Validating SimPaths](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#35-validating-simpaths) details how to run validation on SimPaths. 
 
 ***
 
