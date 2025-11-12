@@ -20,11 +20,15 @@ Research based on SimPaths is rich and growing. See the full list of published a
 ***
 
 [**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
-> [2.1 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#basic-simpaths-run).
-  
-> [2.2 Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#tax-reform-simulation) (via UKMOD).
+> [2.1 SimPaths Executable](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/_edit#21-simpaths-executable)
 
-> [2.3 Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#change-in-the-parameters-of-the-model) (using the GUI or modifying the parameter classes).  
+> [2.2 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/_edit#22-simple-run-without-modifications).
+  
+> [2.3 Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/_edit#23-tax-benefit-reform-simulation) (via UKMOD).
+
+> [2.4 Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/_edit#24-change-in-the-parameters-of-the-modell) (using the GUI or modifying the parameter classes).  
+
+>[2.5 Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/_edit#25-video-tutorials)
 
 ***
 
