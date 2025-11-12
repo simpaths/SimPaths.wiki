@@ -11,33 +11,33 @@ Research based on SimPaths is rich and growing. See the full list of published a
 ***
 
 [**1. SimPaths General**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General) page contains all the basic information on SimPaths:
-> [How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time;
+> [1.1 How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#running-the-simpaths-model) explains how to set up and run the simulation for the first time;
 
-> [Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-parametrisation) elaborates on the information about model parameters;
+> [1.2 Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-parametrisation) elaborates on the information about model parameters;
 
-> [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-structure) describes in detail the functionality provided by the model.
+> [1.3 Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#model-structure) describes in detail the functionality provided by the model.
 
 ***
 
 [**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
-> [Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#basic-simpaths-run).
+> [2.1 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#basic-simpaths-run).
   
-> [Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#tax-reform-simulation) (via UKMOD).
+> [2.2 Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#tax-reform-simulation) (via UKMOD).
 
-> [Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#change-in-the-parameters-of-the-model) (using the GUI or modifying the parameter classes).  
+> [2.3 Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#change-in-the-parameters-of-the-model) (using the GUI or modifying the parameter classes).  
 
 ***
 
 [**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
-> [API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#31-api-documentation-link) provides the links to the various packages used in SimPaths;
+> [3.1 API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#31-api-documentation-link) provides the links to the various packages used in SimPaths;
 
-> [Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#32-modifications-to-simpaths-introducing-a-new-variable) explains how to add a new variable to the model;
+> [3.2 Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#32-modifications-to-simpaths-introducing-a-new-variable) explains how to add a new variable to the model;
 
-> [SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#33-simpaths-development) illustrates how to commit changes using GitHub;
+> [3.3 SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#33-simpaths-development) illustrates how to commit changes using GitHub;
 
-> [SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#34-simpathsstart-class) goes through the structure of the corresponding class of the model.
+> [3.4 SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#34-simpathsstart-class) goes through the structure of the corresponding class of the model.
 
-> [Validating SimPaths](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#35-validating-simpaths) details how to run validation on SimPaths. 
+> [3.5 Validating SimPaths](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#35-validating-simpaths) details how to run validation on SimPaths. 
 
 ***
 
