@@ -5,3 +5,8 @@
 ![SimPaths structure_Page_5](https://github.com/user-attachments/assets/fbdabdb0-bf53-4691-a162-52ece12b5b4e)
 ![SimPaths structure_Page_6](https://github.com/user-attachments/assets/4b9597c3-a2aa-465f-82e2-bcadc80ba7a4)
 ![SimPaths structure_Page_7](https://github.com/user-attachments/assets/6b83c6c2-0f84-4edc-97f8-c10fd77028bd)
+
+**Below another graphical representation:**
+![Data Scheme_Page_1](https://github.com/user-attachments/assets/f8ecc79e-6c54-4488-8ff5-ffba6ee91edc)
+![Data Scheme_Page_2](https://github.com/user-attachments/assets/2f13110d-a875-42a8-8442-65ebdc0e6d51)
+![Data Scheme_Page_3](https://github.com/user-attachments/assets/5e5cfa78-0984-4577-84b6-205a69f2e02a)
