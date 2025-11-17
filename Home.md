@@ -22,7 +22,7 @@ Research based on SimPaths is rich and growing. See the full list of published a
 ***
 
 [**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
-> [2.1 SimPaths Executable](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/_edit#21-simpaths-executable)
+> [2.1 SimPaths Executable](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#21-simpaths-executable)
 
 > [2.2 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#22-simple-run-without-modifications).
   
