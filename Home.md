@@ -54,3 +54,9 @@ Research based on SimPaths is rich and growing. See the full list of published a
 [**5. Research**](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Research) page lists all the published and working papers using SimPaths.
 
 ***
+
+
+
+[**6. Modules **](https://github.com/centreformicrosimulation/SimPaths/wiki/6.-Modules) page lists flow diagrams
+
+***
