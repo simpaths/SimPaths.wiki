@@ -15,9 +15,9 @@ Research based on SimPaths is rich and growing. See the full list of published a
 [**1. SimPaths General**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General) page contains all the basic information on SimPaths:
 > [1.1 How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#11-running-the-simpaths-model) explains how to set up and run the simulation for the first time;
 
-> [1.2 Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Model-parameterisation) elaborates on the information about model parameters;
+> [1.2 Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#13-model-structure) describes in detail the functionality provided by the model.
 
-> [1.3 Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#13-model-structure) describes in detail the functionality provided by the model.
+> [1.3 Model parameterisation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Model-parameterisation) elaborates on the information about model parameters;
 
 ***
 
