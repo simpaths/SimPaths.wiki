@@ -12,7 +12,7 @@ Research based on SimPaths is rich and growing. See the full list of published a
 
 ***
 
-[**1. Model structure**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General) page contains all the basic information on SimPaths and describes in detail the functionality provided by the model.
+[**1. Model structure**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-Model-structure) page contains all the basic information on SimPaths and describes in detail the functionality provided by the model.
 
 ***
 
