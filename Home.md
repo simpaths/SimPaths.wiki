@@ -16,18 +16,18 @@ Research based on SimPaths is rich and growing. See the full list of published a
 
 ***
 
-[**2. Quick start**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
-> [2.1 How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-SimPaths-General#11-running-the-simpaths-model) explains how to set up and run the simulation for the first time;
+[**2. Running SimPaths**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
+> [2.1 How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#21-running-the-simpaths-model) explains how to set up and run the simulation for the first time;
 
-> [2.1 SimPaths Executable](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#21-simpaths-executable)
+> [2.2 SimPaths Executable](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#22-simpaths-executable)
 
-> [2.2 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#22-simple-run-without-modifications).
+> [2.3 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#23-simple-run-without-modifications).
   
-> [2.3 Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start#23-tax-benefit-reform-simulation) (via UKMOD).
+> [2.4 Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#24-tax-benefit-reform-simulation) (via UKMOD).
 
-> [2.4 Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/#24-change-in-the-parameters-of-the-modell) (using the GUI or modifying the parameter classes).  
+> [2.5 Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#25-change-in-the-parameters-of-the-model) (using the GUI or modifying the parameter classes).  
 
->[2.5 Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Quick-Start/#25-video-tutorials)
+>[2.6 Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#26-video-tutorials)
 
 ***
 
