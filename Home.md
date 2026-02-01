@@ -11,6 +11,9 @@ SimPaths models currently exist for the UK, Greece, Hungary, Italy, and Poland. 
 Research based on SimPaths is rich and growing. See the full list of published and working papers in the [Research](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH) page.
 
 ***
+# Outline of this User Guide
+
+
 
 [**1. Model structure**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-Model-structure) page contains all the basic information on SimPaths and describes in detail the functionality provided by the model.
 
