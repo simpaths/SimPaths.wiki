@@ -12,9 +12,10 @@ Research based on SimPaths is rich and growing. See the full list of published a
 
 ***
 # Outline 
-***
 
-[**0. HOW TO CITE & RESEARCH**](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH). A list of references for SimPaths, including the SimPaths reference paper that users are requested to cite in their derived work.
+
+#[0. HOW TO CITE & RESEARCH](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH). 
+A list of references for SimPaths, including the SimPaths reference paper that users are requested to cite in their derived work.
 
 ***
 
