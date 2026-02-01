@@ -17,23 +17,23 @@ Research based on SimPaths is rich and growing. See the full list of published a
 # [0. How to cite & Research](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH)
 A list of references for SimPaths, including the SimPaths reference paper that users are requested to cite in their derived work.
 
-# [1. Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-MODEL-STRUCTURE). 
+# [1. Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-MODEL-STRUCTURE)
 All the basic information on SimPaths and the functionality provided by the model.
 
-# [2. Input data](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-INPUT-DATA). 
+# [2. Input data](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-INPUT-DATA)
 SimPaths runs with demo data. This section explains how to apply for input data representative of the UK population.
 
-# [3. End-Users guide](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-END%E2%80%90USERS-GUIDE). 
+# [3. End-Users guide](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-END%E2%80%90USERS-GUIDE)
 How to run the model though the GUI, modify parameters, create scenarios, and perform uncertainty analysis.
 
-# [4. Developers guide](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-DEVELOPERS-GUIDE). 
+# [4. Developers guide](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-DEVELOPERS-GUIDE)
 How the code is structured ad how to modify it.
 
-# [5. Model validation](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Model-validation). 
+# [5. Model validation](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Model-validation)
 How to validate simulated outputs against real survey data.
 
-# [6. Focus](https://github.com/centreformicrosimulation/SimPaths/wiki/6.-FOCUS).
+# [6. Focus](https://github.com/centreformicrosimulation/SimPaths/wiki/6.-FOCUS)
  How to make the best use of the embedded JAS-mine functionalities. 
 
-# [7. Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/7.-VIDEO-TUTORIALS). 
+# [7. Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/7.-VIDEO-TUTORIALS)
 Step-by-step instructions from installing the environment to understanding the code structure and running SimPaths simulations.
