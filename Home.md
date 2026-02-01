@@ -11,46 +11,37 @@ SimPaths models currently exist for the UK, Greece, Hungary, Italy, and Poland. 
 Research based on SimPaths is rich and growing. See the full list of published and working papers in the [Research](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH) page.
 
 ***
-# Outline of this User Guide
+# Outline 
+***
 
-
-
-[**1. Model structure**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-Model-structure) page contains all the basic information on SimPaths and describes in detail the functionality provided by the model.
+[**0. HOW TO CITE & RESEARCH**](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH). A list of references for SimPaths, including the SimPaths reference paper that users are requested to cite in their derived work.
 
 ***
 
-[**2. Running SimPaths**](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths) page is conceived for external users who want to use/test SimPaths without necessarily running it on Java. Three basic uses can be explored:
-> [2.1 How to run the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#21-running-the-simpaths-model) explains how to set up and run the simulation for the first time;
-
-> [2.2 SimPaths Executable](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#22-simpaths-executable)
-
-> [2.3 Simple run without modifications](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#23-simple-run-without-modifications).
-  
-> [2.4 Tax-benefit reform simulation](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#24-tax-benefit-reform-simulation) (via UKMOD).
-
-> [2.5 Change in the parameters of the model](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#25-change-in-the-parameters-of-the-model) (using the GUI or modifying the parameter classes).  
-
->[2.6 Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-Running-SimPaths#26-video-tutorials)
+[**1. MODEL STRUCTURE**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-MODEL-STRUCTURE). All the basic information on SimPaths and the functionality provided by the model.
 
 ***
 
-[**3. SimPaths for Developers**](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers) page presents the various procedures to contribute to SimPaths development:
-> [3.1 API Documentation Link](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#31-api-documentation-link) provides the links to the various packages used in SimPaths;
-
-> [3.2 Modifications to SimPaths: Introducing a New Variable](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#32-modifications-to-simpaths-introducing-a-new-variable) explains how to add a new variable to the model;
-
-> [3.3 SimPaths Development](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#33-simpaths-development) illustrates how to commit changes using GitHub;
-
-> [3.4 SimPathsStart Class](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#34-simpathsstart-class) goes through the structure of the corresponding class of the model.
-
-> [3.5 Validating SimPaths](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-SimPaths-for-Developers#35-validating-simpaths) details how to run validation on SimPaths. 
+[**2. INPUT DATA](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-INPUT-DATA). SimPaths runs with demo data. This section explains how to apply for input data representative of the UK population.
 
 ***
 
-[**4. Data**](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-Data) page provides information about data sources used by SimPaths.
+[**3. END-USERS GUIDE](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-END%E2%80%90USERS-GUIDE). How to run the model though the GUI, modify parameters, create scenarios, and perform uncertainty analysis.
 
 ***
 
-[**5. Research**](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Research) page lists all the published and working papers using SimPaths.
+[**4. DEVELOPERS GUIDE](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-DEVELOPERS-GUIDE). How the code is structured ad how to modify it.
+
+***
+
+[**5. MODEL VALIDATION](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Model-validation). How to validate simulated outputs against real survey data.
+
+***
+
+[**FOCUS**](https://github.com/centreformicrosimulation/SimPaths/wiki/6.-FOCUS). How to make the best use of the embedded JAS-mine functionalities. 
+
+***
+
+[**7. VIDEO TUTORIALS**](https://github.com/centreformicrosimulation/SimPaths/wiki/7.-VIDEO-TUTORIALS). Step-by-step instructions from installing the environment to understanding the code structure and running SimPaths simulations.
 
 ***
