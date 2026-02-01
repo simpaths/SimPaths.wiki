@@ -8,7 +8,7 @@ SimPaths builds upon `JAS-mine`, which is a Java platform designed for discrete-
  
 SimPaths models currently exist for the UK, Greece, Hungary, Italy, and Poland. This page refers to the UK model; the other European models are available at the corresponding [SimPathsEU](https://github.com/centreformicrosimulation/SimPathsEU) page.
 
-Research based on SimPaths is rich and growing. See the full list of published and working papers in the [Research](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Research) page.
+Research based on SimPaths is rich and growing. See the full list of published and working papers in the [Research](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH) page.
 
 ***
 
