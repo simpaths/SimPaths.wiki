@@ -14,36 +14,26 @@ Research based on SimPaths is rich and growing. See the full list of published a
 # Outline 
 
 
-# [0. HOW TO CITE & RESEARCH](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH). 
-
+# [0. How to cite & Research](https://github.com/centreformicrosimulation/SimPaths/wiki/0.-HOW-TO-CITE-&-RESEARCH)
 A list of references for SimPaths, including the SimPaths reference paper that users are requested to cite in their derived work.
 
-***
+# [1. Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-MODEL-STRUCTURE). 
+All the basic information on SimPaths and the functionality provided by the model.
 
-[**1. MODEL STRUCTURE**](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-MODEL-STRUCTURE). All the basic information on SimPaths and the functionality provided by the model.
+# [2. Input data](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-INPUT-DATA). 
+SimPaths runs with demo data. This section explains how to apply for input data representative of the UK population.
 
-***
+# [3. End-Users guide](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-END%E2%80%90USERS-GUIDE). 
+How to run the model though the GUI, modify parameters, create scenarios, and perform uncertainty analysis.
 
-[**2. INPUT DATA](https://github.com/centreformicrosimulation/SimPaths/wiki/2.-INPUT-DATA). SimPaths runs with demo data. This section explains how to apply for input data representative of the UK population.
+# [4. Developers guide](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-DEVELOPERS-GUIDE). 
+How the code is structured ad how to modify it.
 
-***
+# [5. Model validation](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Model-validation). 
+How to validate simulated outputs against real survey data.
 
-[**3. END-USERS GUIDE](https://github.com/centreformicrosimulation/SimPaths/wiki/3.-END%E2%80%90USERS-GUIDE). How to run the model though the GUI, modify parameters, create scenarios, and perform uncertainty analysis.
+# [6. Focus](https://github.com/centreformicrosimulation/SimPaths/wiki/6.-FOCUS).
+ How to make the best use of the embedded JAS-mine functionalities. 
 
-***
-
-[**4. DEVELOPERS GUIDE](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-DEVELOPERS-GUIDE). How the code is structured ad how to modify it.
-
-***
-
-[**5. MODEL VALIDATION](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Model-validation). How to validate simulated outputs against real survey data.
-
-***
-
-[**FOCUS**](https://github.com/centreformicrosimulation/SimPaths/wiki/6.-FOCUS). How to make the best use of the embedded JAS-mine functionalities. 
-
-***
-
-[**7. VIDEO TUTORIALS**](https://github.com/centreformicrosimulation/SimPaths/wiki/7.-VIDEO-TUTORIALS). Step-by-step instructions from installing the environment to understanding the code structure and running SimPaths simulations.
-
-***
+# [7. Video tutorials](https://github.com/centreformicrosimulation/SimPaths/wiki/7.-VIDEO-TUTORIALS). 
+Step-by-step instructions from installing the environment to understanding the code structure and running SimPaths simulations.
