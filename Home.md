@@ -27,7 +27,7 @@ SimPaths runs with demo data. This section explains how to apply for input data 
 How to run the model though the GUI, modify parameters, create scenarios, and perform uncertainty analysis.
 
 # [4. Developers guide](https://github.com/centreformicrosimulation/SimPaths/wiki/4.-DEVELOPERS-GUIDE)
-How the code is structured ad how to modify it.
+How the code is structured and how to modify it.
 
 # [5. Model validation](https://github.com/centreformicrosimulation/SimPaths/wiki/5.-Model-validation)
 How to validate simulated outputs against real survey data.
