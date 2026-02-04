@@ -4,7 +4,7 @@ Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulatio
 
 SimPaths is an open-source framework for modelling individual and household life course events across multiple domains. The framework projects life histories over time, developing detailed representations of career paths, family and intergenerational relationships, health, and financial circumstances. As a family of models, SimPaths offers a dynamic simulation of how life events evolve and interact within populations. For a detailed description of the building blocks of the model, visit the [Model structure](https://github.com/centreformicrosimulation/SimPaths/wiki/1.-Model-structure) page.  
 
-SimPaths builds upon `JAS-mine`, which is a Java platform designed for discrete-event simulations. Useful resources on `JAS-mine` are collected in the [Centre for Microsimulation and Policy Analysis website](https://www.microsimulation.ac.uk/jas-mine/resources/).
+SimPaths builds upon `JAS-mine`, an open-source Java platform designed for discrete-event simulations. Useful resources on `JAS-mine` are collected in the [Centre for Microsimulation and Policy Analysis website](https://www.microsimulation.ac.uk/jas-mine/resources/).
  
 SimPaths models currently exist for the UK, Greece, Hungary, Italy, and Poland. This page refers to the UK model; the other European models are available at the corresponding [SimPathsEU](https://github.com/centreformicrosimulation/SimPathsEU) page.
 
