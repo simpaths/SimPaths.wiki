@@ -1,6 +1,6 @@
 # SimPaths Wiki
 
-Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulation/SimPaths) project! For a web based version of the same documentation [click here] (https://centreformicrosimulation.github.io/SimPaths/)
+Welcome to the Wiki of the [SimPaths](https://github.com/centreformicrosimulation/SimPaths) project! For a web based version of the same documentation [click here](https://centreformicrosimulation.github.io/SimPaths/)
 
 
 This Wiki serves as the central hub for all documentation related to our project. Whether you are a new contributor, user, or just curious about what we are working on, you'll find useful information here.
